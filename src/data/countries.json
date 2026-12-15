@@ -1,0 +1,326 @@
+[
+  {
+    "id": "716",
+    "iso": "ZWE",
+    "en": "Zimbabwe",
+    "ko": "짐바브웨"
+  },
+  {
+    "id": "180",
+    "iso": "COD",
+    "en": "DR Congo",
+    "ko": "콩고 민주 공화국"
+  },
+  {
+    "id": "288",
+    "iso": "GHA",
+    "en": "Ghana",
+    "ko": "가나"
+  },
+  {
+    "id": "480",
+    "iso": "MUS",
+    "en": "Mauritius",
+    "ko": "모리셔스"
+  },
+  {
+    "id": "690",
+    "iso": "SYC",
+    "en": "Seychelles",
+    "ko": "세이셸"
+  },
+  {
+    "id": "232",
+    "iso": "ERI",
+    "en": "Eritrea",
+    "ko": "에리트레아"
+  },
+  {
+    "id": "024",
+    "iso": "AGO",
+    "en": "Angola",
+    "ko": "앙골라"
+  },
+  {
+    "id": "384",
+    "iso": "CIV",
+    "en": "Ivory Coast",
+    "ko": "코트디부아르"
+  },
+  {
+    "id": "466",
+    "iso": "MLI",
+    "en": "Mali",
+    "ko": "말리"
+  },
+  {
+    "id": "266",
+    "iso": "GAB",
+    "en": "Gabon",
+    "ko": "가봉"
+  },
+  {
+    "id": "800",
+    "iso": "UGA",
+    "en": "Uganda",
+    "ko": "우간다"
+  },
+  {
+    "id": "434",
+    "iso": "LBY",
+    "en": "Libya",
+    "ko": "리비아"
+  },
+  {
+    "id": "562",
+    "iso": "NER",
+    "en": "Niger",
+    "ko": "니제르"
+  },
+  {
+    "id": "226",
+    "iso": "GNQ",
+    "en": "Equatorial Guinea",
+    "ko": "적도 기니"
+  },
+  {
+    "id": "262",
+    "iso": "DJI",
+    "en": "Djibouti",
+    "ko": "지부티"
+  },
+  {
+    "id": "426",
+    "iso": "LSO",
+    "en": "Lesotho",
+    "ko": "레소토"
+  },
+  {
+    "id": "174",
+    "iso": "COM",
+    "en": "Comoros",
+    "ko": "코모로"
+  },
+  {
+    "id": "478",
+    "iso": "MRT",
+    "en": "Mauritania",
+    "ko": "모리타니"
+  },
+  {
+    "id": "148",
+    "iso": "TCD",
+    "en": "Chad",
+    "ko": "차드"
+  },
+  {
+    "id": "108",
+    "iso": "BDI",
+    "en": "Burundi",
+    "ko": "부룬디"
+  },
+  {
+    "id": "231",
+    "iso": "ETH",
+    "en": "Ethiopia",
+    "ko": "에티오피아"
+  },
+  {
+    "id": "270",
+    "iso": "GMB",
+    "en": "Gambia",
+    "ko": "감비아"
+  },
+  {
+    "id": "768",
+    "iso": "TGO",
+    "en": "Togo",
+    "ko": "토고"
+  },
+  {
+    "id": "694",
+    "iso": "SLE",
+    "en": "Sierra Leone",
+    "ko": "시에라리온"
+  },
+  {
+    "id": "072",
+    "iso": "BWA",
+    "en": "Botswana",
+    "ko": "보츠와나"
+  },
+  {
+    "id": "686",
+    "iso": "SEN",
+    "en": "Senegal",
+    "ko": "세네갈"
+  },
+  {
+    "id": "404",
+    "iso": "KEN",
+    "en": "Kenya",
+    "ko": "케냐"
+  },
+  {
+    "id": "854",
+    "iso": "BFA",
+    "en": "Burkina Faso",
+    "ko": "부르키나파소"
+  },
+  {
+    "id": "646",
+    "iso": "RWA",
+    "en": "Rwanda",
+    "ko": "르완다"
+  },
+  {
+    "id": "454",
+    "iso": "MWI",
+    "en": "Malawi",
+    "ko": "말라위"
+  },
+  {
+    "id": "178",
+    "iso": "COG",
+    "en": "Republic of the Congo",
+    "ko": "콩고"
+  },
+  {
+    "id": "710",
+    "iso": "ZAF",
+    "en": "South Africa",
+    "ko": "남아프리카 공화국"
+  },
+  {
+    "id": "706",
+    "iso": "SOM",
+    "en": "Somalia",
+    "ko": "소말리아"
+  },
+  {
+    "id": "120",
+    "iso": "CMR",
+    "en": "Cameroon",
+    "ko": "카메룬"
+  },
+  {
+    "id": "894",
+    "iso": "ZMB",
+    "en": "Zambia",
+    "ko": "잠비아"
+  },
+  {
+    "id": "729",
+    "iso": "SDN",
+    "en": "Sudan",
+    "ko": "수단"
+  },
+  {
+    "id": "430",
+    "iso": "LBR",
+    "en": "Liberia",
+    "ko": "라이베리아"
+  },
+  {
+    "id": "834",
+    "iso": "TZA",
+    "en": "Tanzania",
+    "ko": "탄자니아"
+  },
+  {
+    "id": "012",
+    "iso": "DZA",
+    "en": "Algeria",
+    "ko": "알제리"
+  },
+  {
+    "id": "748",
+    "iso": "SWZ",
+    "en": "Eswatini",
+    "ko": "에스와티니"
+  },
+  {
+    "id": "140",
+    "iso": "CAF",
+    "en": "Central African Republic",
+    "ko": "중앙아프리카 공화국"
+  },
+  {
+    "id": "324",
+    "iso": "GIN",
+    "en": "Guinea",
+    "ko": "기니"
+  },
+  {
+    "id": "678",
+    "iso": "STP",
+    "en": "São Tomé and Príncipe",
+    "ko": "상투메 프린시페"
+  },
+  {
+    "id": "450",
+    "iso": "MDG",
+    "en": "Madagascar",
+    "ko": "마다가스카르"
+  },
+  {
+    "id": "508",
+    "iso": "MOZ",
+    "en": "Mozambique",
+    "ko": "모잠비크"
+  },
+  {
+    "id": "504",
+    "iso": "MAR",
+    "en": "Morocco",
+    "ko": "모로코"
+  },
+  {
+    "id": "132",
+    "iso": "CPV",
+    "en": "Cape Verde",
+    "ko": "카보베르데"
+  },
+  {
+    "id": "516",
+    "iso": "NAM",
+    "en": "Namibia",
+    "ko": "나미비아"
+  },
+  {
+    "id": "566",
+    "iso": "NGA",
+    "en": "Nigeria",
+    "ko": "나이지리아"
+  },
+  {
+    "id": "818",
+    "iso": "EGY",
+    "en": "Egypt",
+    "ko": "이집트"
+  },
+  {
+    "id": "728",
+    "iso": "SSD",
+    "en": "South Sudan",
+    "ko": "남수단"
+  },
+  {
+    "id": "624",
+    "iso": "GNB",
+    "en": "Guinea-Bissau",
+    "ko": "기니비사우"
+  },
+  {
+    "id": "788",
+    "iso": "TUN",
+    "en": "Tunisia",
+    "ko": "튀니지"
+  },
+  {
+    "id": "204",
+    "iso": "BEN",
+    "en": "Benin",
+    "ko": "베냉"
+  }
+]
